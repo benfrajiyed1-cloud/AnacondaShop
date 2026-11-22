@@ -4,13 +4,96 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AnacondaShop-Acceuil</title>
+    <link rel="icon" href="AS.png">
+    <style>
+         body{
+            background-color: #333;
+
+        }
+        nav{
+            background-image: linear-gradient(#000046,#152032);
+            height: 100px;
+            width: 100%;
+        }
+        h3{
+            color:cadetblue;
+            font-family: Arial, Helvetica, sans-serif;
+            text-indent: 5px;
+            font-size: 20px;
+        }
+         div{
+            list-style: none;
+            float: right;
+            margin: 20px;
+            font-size: 20px;
+            border-left: solid 5px #333;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            transition: transform 1s;
+
+        }
+        a{
+            text-decoration: none;
+        }
+        div:hover{
+            transform: scale(1.1);
+        }
+        section{
+            background-image: url(montre.jpg);
+            height: 500px;
+            width: 100%;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        #fot{
+            text-align: center;
+            font-size: 20px;
+            padding: 20px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        footer{
+            height: 80px;
+            background-image: linear-gradient(#507382,#c6f8ff);
+            width: 100%;
+        }
+        #prg-acc{
+            font-size: 25px;
+            color: burlywood;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            padding: 10px;
+            float:left;
+        }
+         #decou{
+            margin-left: 43%;
+            height: 80px;
+            width: 150px;
+            background-color: darkcyan;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            border-radius: 20px;
+            font-size: 20px;
+            border: 0px solid;
+            transition: transform 0.5s;
+        }
+        #decou:hover{
+            transform: scale(1.05);
+        }
+    </style>
 </head>
 <body>
-    <p>
-    Sehr geehrter Kunde,☺<br>
-    herzlich willkommen bei AnacondaShop, Ihrem Online-Shop für Herrenaccessoires und persönliche Pflegeartikel.<br>
-    Wir hoffen, dass Ihnen unsere Produkte gefallen und Sie bei uns genau das finden, wonach Sie suchen.<br>
-    Vielen Dank für Ihren Besuch!🙏
+    <nav>
+        <h3>AnacondaShop</h3>
+        <ul>
+            <div><li class="mod"><a href="contact.html">Contact</a></li></div>
+            <div><li class="mod"><a href="produits.html">Nos Produits</a></li></div>
+            <div><li class="mod"><a href="acceuil.html">Acceuil</a></li></div>
+        </ul>
+    </nav>
+    <section>
+    <p id="prg-acc">
+        Bienvenue dans notre boutique en ligne !<br>
+        Vous pouvez voir nos produits et découvrir des articles originaux<br> en vêtements et accessoires.<br> Parce que votre confiance est notre priorité,<br>chaque achat est sécurisé et accompagné de sa facture.<br>Nous espérons que nos produits vous plairont.
     </p>
+    <button id="decou"><a href="produits.html" id="ap">Découvrez nos produits</a></button>
+    </section>
+    <footer><p id="fot">© Avec AnacondaShop: Tous droits réservés</p></footer>
 </body>
 </html>
