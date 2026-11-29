@@ -4,8 +4,171 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AnacondaShop-Contact</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="script.js"></script>
+    <style>
+        body{
+            background-color: #333;
+        }
+        nav{
+            background-image: linear-gradient(#000046,#152032);
+            height: 100px;
+            width: 100%;
+        }
+        h3{
+            color:cadetblue;
+            font-family: Arial, Helvetica, sans-serif;
+            text-indent: 5px;
+            font-size: 20px;
+        }
+        div{
+            list-style: none;
+            float: right;
+            margin: 20px;
+            font-size: 20px;
+            border-left: solid 5px #333;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            transition: transform 1s;
+
+        }
+        a{
+            text-decoration: none;
+        }
+        div:hover{
+            transform: scale(1.1);
+        }
+        section{
+            margin-top: 1%;
+            background-color: cornsilk;
+            height: 600px;
+        }
+        fieldset{
+            border: 3px solid burlywood;
+            background-color: beige;
+            border-radius: 20px;
+            height: 500px;
+        }
+        form{
+            width: 60%;
+            float: right;
+            padding: 10px;
+            
+        }
+        #realisateur{
+            font-size: 20px;
+            padding: 10px;
+            text-decoration: underline;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+           
+        }
+        #divprof{
+            padding-top: 10px;
+            float: left;
+            transition: transform;
+            background-color: burlywood;
+            border: 0px;
+            width: 35%;
+            border-radius: 20px;
+            height: 500px;
+        }
+        #divprof:hover{
+            transform: none;
+        }
+        img{
+            display: block;
+            margin: 0 auto;
+            height: 30%;
+            width: 30%;
+            border-radius:20px;
+            transition: transform 0.75s;
+        }
+        img:hover{
+            transform: scale(1.1);
+        }
+        #cont{
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 15px;
+            color: black;
+        }
+        span{
+            text-indent: 10px;
+            color: darkcyan;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+        }
+        .log{
+            padding-left: 15px;
+            font-size: 30px;
+            color:brown;
+        }
+        input,textarea{
+            margin-top: 15px;
+            width: 70%;
+            height: 50px;
+            border: 1px solid burlywood;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 15px;
+        }
+        #bts{
+            height: 50px;
+            width: 12%;
+            background-color: burlywood;
+            border: 0px;
+            font-size: 20px;
+            border-radius: 15px;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        #btr{
+            height: 50px;
+            width: 12%;
+            background-color: white;
+            border: 0px;
+            border-radius: 15px;
+            font-size: 20px;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+         #fot{
+            text-align: center;
+            font-size: 20px;
+            padding: 20px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        footer{
+            height: 80px;
+            background-image: linear-gradient(#507382,#c6f8ff);
+        }
+    </style>
 </head>
 <body>
-    
+    <nav>
+        <h3>AnacondaShop</h3>
+        <ul>
+            <div><li><a href="contact.html">Contact</a></li></div>
+            <div><li><a href="produits.html">Nos Produits</a></li></div>
+            <div><li><a href="acceuil.html">Acceuil</a></li></div>
+        </ul>
+    </nav>
+    <section>
+        <div id="divprof">
+            <p id="realisateur">Ce Travail a été réalisé par Iyed Ben Fraj</p><br>
+            <img src="bf.jpg">
+            <p id="cont">
+                <span>Nom et Prénom:</span>Iyed Ben Fraj<br><span>Date De Naissance:</span>17/08/2005<br><span>Mes centres d'intérêt:</span>le développement web et d'applications<br><span>Conntactez-Moi:</span>
+            </p>
+            <a href="https://www.instagram.com/benfraj_iyed/" class="log"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/iyed.benfrdj/" class="log"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://github.com/benfrajiyed1-cloud" class="log"><i class="fa-brands fa-github"></i></a>
+        </div>
+    <form action="">
+        <fieldset>
+            <input type="text" placeholder="Nom et Prénom" max="20" id="np"><br>
+            <textarea  id="tex" placeholder="Votre Sujet"></textarea><br>
+            <input type="tel" placeholder="Votre Numéro" maxlength="8" id="num"><br>
+            <input type="email" placeholder="Votre Email" required id="ema"><br>
+            <input type="submit" value="Envoyer" id="bts" onclick="verif()">
+            <input type="reset" value="Annuler" id="btr">
+        </fieldset>
+    </form>
+    </section>
+    <footer><p id="fot">© Avec AnacondaShop: Tous droits réservés</p></footer>
 </body>
 </html>

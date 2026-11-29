@@ -4,8 +4,126 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AnacondaShop-Nos Produit</title>
+    <style>
+        body{
+            background-color: #333;
+        }
+        nav{
+            background-image: linear-gradient(#000046,#152032);
+            height: 100px;
+            width: 100%;
+        }
+        h3{
+            color:cadetblue;
+            font-family: Arial, Helvetica, sans-serif;
+            text-indent: 5px;
+            font-size: 20px;
+        }
+        div{
+            list-style: none;
+            float: right;
+            margin: 20px;
+            font-size: 20px;
+            border-left: solid 5px #333;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            transition: transform 1s;
+
+        }
+        a{
+            text-decoration: none;
+        }
+        div:hover{
+            transform: scale(1.1);
+        }
+        section{
+            height: 700px;
+            width: 100%;
+            background-color: azure;
+            margin: 1%;
+        }
+        .pro-switch{
+            display: inline-block;
+            width: 30%;
+            height: 300px;
+            border: 0px;
+            background-color: darkslategray;
+        }
+        .pro-switch:hover{
+            transform: scale(1.0);
+        }
+        .ims{
+            height: 55%;
+            width: 50%;
+            margin: auto;
+            display: block;
+            padding-top: 5px;
+        }
+        .mark{
+            text-align: center;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            color:burlywood;
+        }
+        .prx{
+            text-align: center;
+            color: darkred;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        h1{
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            text-align: center;
+            color: #152032;
+        }
+        .pro-capuche{
+            display: inline-block;
+            width: 30%;
+            height: 300px;
+            border: 0px;
+            background-color: darkslategray;
+        }
+        .pro-capuche:hover{
+            transform: scale(1.0);
+        }
+        .imc{
+            height: 55%;
+            width: 50%;
+            margin: auto;
+            display: block;
+            padding-top: 5px;
+        }
+    </style>
 </head>
 <body>
-    
+     <nav>
+        <h3>AnacondaShop</h3>
+        <ul>
+            <div><li><a href="contact.html">Contact</a></li></div>
+            <div><li><a href="produits.html">Nos Produits</a></li></div>
+            <div><li><a href="acceuil.html">Acceuil</a></li></div>
+        </ul>
+    </nav>
+    <section>
+        <h1>Les Montres</h1>
+        <div class="pro-switch">
+            <img src="swach.jpg" class="ims">
+            <p class="mark">SWATCH WAFFELRAFFEL</p>
+            <p class="prx">280 DT</p>
+        </div>
+        <div class="pro-switch">
+            <img src="trissot.jpg" class="ims">
+            <p class="mark">TISSOT PR 100</p>
+            <p class="prx">900 DT</p>
+        </div>
+        <div class="pro-switch">
+            <img src="ride.jpg" class="ims">
+            <p class="mark">SWATCH RIDE IN STYLE</p>
+            <p class="prx">520 DT</p>
+        </div>
+        <h1>Les Capuches</h1>
+        <div class="pro-capuche">
+            <img src="cking.webp" class="imc">
+            <p class="mark">Capuche KING - Noir</p>
+            <p class="prx">50 DT</p>
+        </div>
+    </section>
 </body>
 </html>
