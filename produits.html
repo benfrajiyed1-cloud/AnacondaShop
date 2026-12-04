@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AnacondaShop-Nos Produit</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="script.js"></script>
+    <link rel="icon" href="AS.png">
     <style>
         body{
             background-color: #333;
@@ -36,7 +39,7 @@
             transform: scale(1.1);
         }
         section{
-            height: 900px;
+            height: 170rem;
             width: 100%;
             background-color: azure;
             margin: 1%;
@@ -44,12 +47,12 @@
         .pro-switch{
             display: inline-block;
             width: 30%;
-            height: 300px;
+            height: 350px;
             border: 0px;
             background-color: darkslategray;
         }
         .pro-switch:hover{
-            transform: scale(1.0);
+            transform: scale(1.1);
         }
         .ims{
             height: 55%;
@@ -57,6 +60,7 @@
             margin: auto;
             display: block;
             padding-top: 5px;
+            border-radius: 20px;
         }
         .mark{
             text-align: center;
@@ -76,12 +80,12 @@
         .pro-capuche{
             display: inline-block;
             width: 30%;
-            height: 300px;
+            height: 350px;
             border: 0px;
             background-color: darkslategray;
         }
         .pro-capuche:hover{
-            transform: scale(1.0);
+            transform: scale(1.1);
         }
         .imc{
             height: 55%;
@@ -89,6 +93,128 @@
             margin: auto;
             display: block;
             padding-top: 5px;
+            border-radius: 20px;
+        }
+        .pro-casquette{
+            display: inline-block;
+            width: 30%;
+            height: 350px;
+            border: 0px;
+            background-color: darkslategray;
+        }
+        .pro-casquette:hover{
+            transform: scale(1.1);
+        }
+        .ccas{
+            height: 55%;
+            width: 50%;
+            margin: auto;
+            display: block;
+            padding-top: 5px;
+            border-radius: 20px;
+        }
+        .pro-chs{
+            display: inline-block;
+            width: 30%;
+            height: 350px;
+            border: 0px;
+            background-color: darkslategray;
+        }
+        .pro-chs:hover{
+            transform: scale(1.1);
+        }
+        .cchs{
+            height: 55%;
+            width: 50%;
+            margin: auto;
+            display: block;
+            padding-top: 5px;
+            border-radius: 20px;
+        }
+        .pro-pon{
+            display: inline-block;
+            width: 30%;
+            height: 350px;
+            border: 0px;
+            background-color: darkslategray;
+        }
+        .pro-pon:hover{
+            transform: scale(1.1);
+        }
+        .cpon{
+            height: 55%;
+            width: 50%;
+            margin: auto;
+            display: block;
+            padding-top: 5px;
+            border-radius: 20px;
+        }
+        #fot{
+            text-align: center;
+            font-size: 20px;
+            padding: 20px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        footer{
+            height: 80px;
+            background-image: linear-gradient(#507382,#c6f8ff);
+        }
+        #as{
+            height: 400px;
+            width: 40%;
+            margin: auto;
+            display: block;
+            animation-name: anaconda;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+            animation-delay: 0s;
+            float: right;
+        }
+        @keyframes anaconda{
+            from{transform: scale(0.1);}
+            to{transform:scale(1.1)}
+        }
+        button{
+            height: 40px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 1%;
+            display: block;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color: burlywood;
+            background-color: #333;
+            border: 0px;
+            border-radius: 10px;
+        }
+        #res{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 30px;
+            text-indent: 10px;
+            color: darkkhaki;
+            padding-top: 50px;
+            text-decoration: underline;
+        }
+        #fin{
+            float: left;
+            border: 3px solid khaki;
+            width: 40%;
+            height: 400px;
+            margin-left: 2%;
+            transition: transform 1s;
+        }
+        #fin:hover{
+            transform: scale(1.1);
+        }
+        #merci{
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            font-size: 20px;
+            text-align: center;
+            padding-top: 25%;
+        }
+        .log{
+            margin-left: 50px;
+            font-size: 30px;
+            color:brown;
         }
     </style>
 </head>
@@ -106,34 +232,106 @@
         <div class="pro-switch">
             <img src="swach.jpg" class="ims">
             <p class="mark">SWATCH WAFFELRAFFEL</p>
-            <p class="prx">280 DT</p>
+            <p class="prx"  name="pr">280 DT</p>
+            <button  onclick="ajout(280)">Ajouter Dans Panier</button>
         </div>
         <div class="pro-switch">
             <img src="trissot.jpg" class="ims">
             <p class="mark">TISSOT PR 100</p>
-            <p class="prx">900 DT</p>
+            <p class="prx" name="pr">900 DT</p>
+            <button onclick="ajout(900)">Ajouter Dans Panier</button>
         </div>
         <div class="pro-switch">
             <img src="ride.jpg" class="ims">
             <p class="mark">SWATCH RIDE IN STYLE</p>
             <p class="prx">520 DT</p>
+             <button onclick="ajout(520)">Ajouter Dans Panier</button>
         </div>
         <h1>Les Capuches</h1>
         <div class="pro-capuche">
             <img src="cking.webp" class="imc">
             <p class="mark">Capuche KING - Noir</p>
             <p class="prx">50 DT</p>
+            <button onclick="ajout(50)">Ajouter Dans Panier</button>
         </div>
         <div class="pro-capuche">
             <img src="capblanc.jpg" class="imc">
             <p class="mark">capuche 100% coton - blanc</p>
             <p class="prx">90 DT</p>
+            <button onclick="ajout(90)">Ajouter Dans Panier</button>
         </div>
         <div class="pro-capuche">
             <img src="capbeige.jpg" class="imc">
             <p class="mark">Capuche Beige Homme Jack & Jones</p>
             <p class="prx">80 DT</p>
+             <button onclick="ajout(80)">Ajouter Dans Panier</button>
         </div>
+        <h1>Les Casquettes</h1>
+        <div class="pro-casquette">
+            <img src="cas1.jfif" class="ccas">
+            <p class="mark">Casquette unie 100% coton - marine</p>
+            <p class="prx">30 DT</p>
+             <button onclick="ajout(30)">Ajouter Dans Panier</button>
+        </div>
+        <div class="pro-casquette">
+            <img src="cas2.webp" class="ccas">
+            <p class="mark">Casquette Homme CALVIN KLEIN</p>
+            <p class="prx">100 DT</p>
+             <button onclick="ajout(100)">Ajouter Dans Panier</button>
+        </div>
+        <div class="pro-casquette">
+            <img src="cas3.webp" class="ccas">
+            <p class="mark">Casquette STARTEDIN</p>
+            <p class="prx">30 DT</p>
+             <button onclick="ajout(30)">Ajouter Dans Panier</button>
+        </div>
+        <h1>Les Chaussures</h1>
+        <div class="pro-chs">
+            <img src="airf1.png" class="cchs">
+            <p class="mark">Chaussure Air Force 1 '07 Nike</p>
+            <p class="prx">300 DT</p>
+             <button onclick="ajout(300)">Ajouter Dans Panier</button>
+        </div>
+         <div class="pro-chs">
+            <img src="airf2.jpg" class="cchs">
+            <p class="mark">Nike Air Force 1 Low '07</p>
+            <p class="prx">190 DT</p>
+             <button onclick="ajout(190)">Ajouter Dans Panier</button>
+        </div>
+         <div class="pro-chs">
+            <img src="stan.png" class="cchs">
+            <p class="mark">Chaussures Stan Smith Adidas</p>
+            <p class="prx">210 DT</p>
+             <button onclick="ajout(210)">Ajouter Dans Panier</button>
+        </div>
+        <h1>Les Pantalons</h1>
+        <div class="pro-pon">
+            <img src="car1.jpg" class="cpon">
+            <p class="mark">Pantalon cargo slim en coton stretch-noir</p>
+            <p class="prx">80 DT</p>
+             <button onclick="ajout(80)">Ajouter Dans Panier</button>
+        </div>
+        <div class="pro-pon">
+            <img src="car2.jpg" class="cpon">
+            <p class="mark">Pantalon cargo slim en coton stretch-kaki</p>
+            <p class="prx">80 DT</p>
+             <button onclick="ajout(80)">Ajouter Dans Panier</button>
+        </div>
+        <div class="pro-pon">
+            <img src="car3.jpg" class="cpon">
+            <p class="mark">Pantalon cargo slim en coton stretch-beige</p>
+            <p class="prx">80 DT</p>
+             <button onclick="ajout(80)">Ajouter Dans Panier</button>
+        </div>
+        <div id="fin">
+        <p id="res"></p>
+        <p id="merci">Merci d'avoir choisi AnacondaShop🤩<br>Pour plus d'informations, n'hésitez pas à nous contacter<br>+216 48013696</p>
+        <a href="https://www.instagram.com/benfraj_iyed/" class="log"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.facebook.com/iyed.benfrdj/" class="log"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://github.com/benfrajiyed1-cloud" class="log"><i class="fa-brands fa-github"></i></a>
+        </div>
+        <img src="AS.png" id="as">
     </section>
+    <footer><p id="fot">© Avec AnacondaShop: Tous droits réservés</p></footer>
 </body>
 </html>

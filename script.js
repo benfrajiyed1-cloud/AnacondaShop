@@ -34,3 +34,9 @@ function chiffre(ch) {
   }
   return true;
 }
+
+prtot = 0;
+function ajout(prix) {
+  prtot = prtot + parseInt(prix);
+   document.getElementById("res").innerHTML = "La somme des produits est = " + prtot +"DT";
+}
